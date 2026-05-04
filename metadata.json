@@ -1,0 +1,6 @@
+{
+  "name": "Jarvi",
+  "description": "A personal context search engine that lives on your hardware. Jarvi indexes every PDF, browser tab, and Slack thread you touch, providing instant recall without ever sending a byte to the cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
